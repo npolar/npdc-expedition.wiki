@@ -28,7 +28,7 @@ To edit an existing record not yet submitted, select the entry and open the list
 
 [[https://github.com/npolar/npdc-expedition/blob/master/docs/img/800px-Save_add_expend_small.png |alt="Use save button"]]
 
-You can add a new entry by clicking on the blue "+"-symbol or expand an already created entry by clicking on the "v" symbol. Similarly, you can delete an entry or move it down in the list by using the "three lines"-symbol (see screenshot above).
+You can add a new entry by clicking on the blue "+"-symbol or expand an already created entry by clicking on the "v" symbol. Similarly, you can delete an entry or move it down in the list by using the "three lines"-symbol (see picture above).
 
 You can switch between tabs as you wish without saving, but you should save from time to time not to loose data. After you have saved the information, the first tab page will appear again.
 
