@@ -54,19 +54,13 @@ The first tab contains overview information.
 
 **Return placename:** Name of place where you end the expedition. 
 
-**Platforms / type:** Choose platform from the select list.
+**Platforms:** Choose a platform from the select list. If the platform is a ship, include vessel name: In some cases also platforms other than ships could have a name. Only applicable for Kronprins Haakon: Please add who was responsible for the cruise, usually the Norwegian Polar Institute, Institute of Marine Research or the Arctic University of Norway. 
 
-
-
-Only applicable for Kronprins Haakon: Please add who was responsible for the cruise, usually the Norwegian Polar Institute, Institute of Marine Research or the Arctic University of Norway. 
-
-
-
-
+##Activities
 
 **Topics:** select all the topics that applies.
 
-**Group stay dates:** The date the first person in the group arroved and the date the last person in the group departed. Alternatively, if the group arrived and then went into the field and later came back, write the dates they were at the research station only in two different date entries.
+
 
 ##People
 Choose between the PEOPLE tab or the GROUP tab.
@@ -81,8 +75,8 @@ Choose between the PEOPLE tab or the GROUP tab.
 
 **Days at the research station:** Register the arrival and departure date of the person. If the person leaves f.ex. on a field trip and returns later, it should be registered twice - first arrival and departure date and last arrival and departure date. Check "Support by research station but not staying at the station" if a person is not staying over night outdoors but receives food and logistics support from the research station. 
 
-##Groups
-Choose between the PEOPLE tab or the GROUPS tab. For non-scientists such as f.ex. VIP groups it is not necessary to be specific about the names, thus use the Groups tab. 
+##Locations
+Choose between the locations tab or the track upload tab. For non-scientists such as f.ex. VIP groups it is not necessary to be specific about the names, thus use the Groups tab. 
 
 **Number of persons:** The number of persons in the group, f.ex. 7.
 
@@ -94,6 +88,9 @@ Choose between the PEOPLE tab or the GROUPS tab. For non-scientists such as f.ex
 
 **Days at the research station:** Register the arrival and departure date of the group. If the group is split between several different dates, you must split the group in individual entries as well.
 
+##Tracks
+
+##File upload
 
 ##Links
 **Relation between this registration and the link:** Here you should add links to a project registered in the project database or alternatively a link to an external database. You could also link to a dataset, a larger research program to which the visitors belong or the registered expedition.
