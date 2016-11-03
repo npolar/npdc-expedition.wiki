@@ -26,7 +26,7 @@ Go to the homepage, [Norwegian Polar Institute Expedition Database](https://data
 
 To edit an existing record not yet submitted, select the entry and open the listing for this entry. Choose "Edit”, the green button in the right corner with a pencil-icon. When you are on the edit page, you can save your data by using the green "Save" button to the right with a disk symbol.
 
-[[https://github.com/npolar/npdc-expedition/blob/master/docs/800px-Save_add_expend_small.png |alt="Use save button"]]
+[[https://github.com/npolar/npdc-expedition/blob/master/docs/img/800px-Save_add_expend_small.png |alt="Use save button"]]
 
 You can switch between tabs as you wish without saving, but you should save from time to time not to loose data. After you have saved the information, the first tab page will appear again.
 
