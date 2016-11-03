@@ -17,7 +17,7 @@ If you do not see any green buttons to the right at all when you should be logge
 #Language
 We are trying to keep the database in English, but if you want Norwegian texts, you can use "Usermenu" and select "English" at the bottom of the menu. Then you will be able to switch to Norwegian texts.
 
-[[https://github.com/npolar/npdc-expedition/blob/master/docs/language_detail.png|alt="Change language"]]
+[[https://github.com/npolar/npdc-expedition/blob/master/docs/img/800px-Expedition_new_small.png |alt="Add new entry"]]
 
 #Get started
 Go to the homepage, [Norwegian Polar Institute Expedition Database](https://data.npolar.no/expedition). To enter a new entry, choose "New", the green "+"-icon button in the top right corner (see screenshot below).
