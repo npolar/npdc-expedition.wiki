@@ -85,6 +85,8 @@ Choose between the PEOPLE tab or the GROUP tab.
 ##Locations
 Choose between the locations tab or the track upload tab. For non-scientists such as f.ex. VIP groups it is not necessary to be specific about the names, thus use the Groups tab. 
 
+[[https://github.com/npolar/npdc-expedition/blob/master/docs/img/Expedition_map_small.png | alt="Add boundary box in map"]]
+
 **Number of persons:** The number of persons in the group, f.ex. 7.
 
 **Organisation:** Name their organisation. If you f.ex. have 3 persons from the Ministry of Climate and Environment and 4 from NPI, split the group in two and register the people from the Ministry of Climate and Environment separately from the NPI staff.
