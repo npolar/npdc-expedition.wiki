@@ -54,7 +54,7 @@ The first tab contains overview information.
 
 **Return placename:** Name of place where you end the expedition. 
 
-**Platforms:** Choose a platform from the select list. If the platform is a ship, include vessel name: In some cases also platforms other than ships could have a name. Only applicable for Kronprins Haakon: Please add who was responsible for the cruise, usually the Norwegian Polar Institute, Institute of Marine Research or the Arctic University of Norway. 
+**Platforms:** Choose a platform from the select list. If the platform is a ship, include vessel name: In some cases also platforms other than ships could have a name. Cruise responsible is only applicable for Kronprins Haakon: Please add who was responsible for the cruise, usually the Norwegian Polar Institute, Institute of Marine Research or the Arctic University of Norway. 
 
 ##Activities
 
