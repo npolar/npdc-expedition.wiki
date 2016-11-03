@@ -8,7 +8,7 @@ The field- or cruise leader is responsible for completing the field for his/hers
 To enter a new entry in the database or to edit a draft entry, start by logging in to 
 [Norwegian Polar Institute Expedition Database](https://data.npolar.no/expedition). Use the "user menu" button located in the upper right corner (se picture below).
 
-[[https://github.com/npolar/npdc-expedition/blob/master/docs/800px-Expedition_login_small.png|alt="How to login"]]
+[[https://github.com/npolar/npdc-expedition/tree/master/docs/img/800px-Expedition_login_small.png|alt="How to login"]]
 
 If you do not have a data.npolar.no account, choose the "user menu" icon, write your e-mail address and choose the "email code"-button. You should then receive a one-time password and a link to update your password by email. If you know your login name but have forgotten your password, you can also use the button "email code". 
 
