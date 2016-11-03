@@ -22,7 +22,7 @@ We are trying to keep the database in English, but if you want Norwegian texts, 
 #Get started
 Go to the homepage, [Norwegian Polar Institute Expedition Database](https://data.npolar.no/expedition). To enter a new entry, choose "New", the green "+"-icon button in the top right corner (see screenshot below).
 
-[[https://github.com/npolar/npdc-expedition/blob/master/docs/800px-Expedition_new_small.png |alt="Use new button"]]
+[[https://github.com/npolar/npdc-expedition/blob/master/docs/img/800px-Expedition_new_small.png |alt="Use new button"]]
 
 To edit an existing record not yet submitted, select the entry and open the listing for this entry. Choose "Edit”, the green button in the right corner with a pencil-icon. When you are on the edit page, you can save your data by using the green "Save" button to the right with a disk symbol.
 
