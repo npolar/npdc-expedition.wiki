@@ -32,21 +32,37 @@ You can add a new entry by clicking on the blue "+"-symbol or expand an already 
 
 You can switch between tabs as you wish without saving, but you should save from time to time not to loose data. After you have saved the information, the first tab page will appear again.
 
-On the last tab, "Edits", when you set "draft (not visible to Internet users)" to "no" and save, the entry will be included in the statistics. If set to "yes" the entry will not be a part of the statistics.
+On the last tab, "Edits", when you set "draft (not visible to Internet users)" to "no" and save, the entry will be visible to Internet users. If set to "yes" the entry will not be visible to Internet users.
 
 
 #Tabs
 
-##Core
-**Research project title or other title:** Write the project name or alternatively a short title describing the activity f.ex. "VIP guests from the Ministry of Climate and Environment visiting"
+##Expedition
+The first tab contains overview information.
+ 
+**Expedition name:** Name of the expedition. Please pay extra attention when making the title. Make a title that is understandable to everybody, and avoid abbreviations.  
 
-Please pay extra attention when making the title. Make a title that is understandable to everybody, and avoid abbreviations.  
-
-**Research station:** Choose between Troll, Norvegia og Sverdrup Research Station.
-
-**Type of research:** Select from the list.
+**Type of expedition:** Either cruise or field work
 
 **Summary:** Write a short summary of the activity.
+
+**Departure date:** Date when you are starting the expedition.
+
+**Return date:** Last day of expedition.
+
+**Departure placename:** Name of place where you start the expedition.
+
+**Return placename:** Name of place where you end the expedition. 
+
+**Platforms / type:** Choose platform from the select list.
+
+
+
+Only applicable for Kronprins Haakon: Please add who was responsible for the cruise, usually the Norwegian Polar Institute, Institute of Marine Research or the Arctic University of Norway. 
+
+
+
+
 
 **Topics:** select all the topics that applies.
 
