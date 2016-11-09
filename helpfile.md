@@ -1,7 +1,7 @@
 #Background
 The Norwegian Polar Institute Expedition Database is a tool for keeping track of NPI’s expeditions in the long run. The database will be used for presenting our expeditions to the outside world, and for reporting to our owners, Office of the Auditor General in Norway (Riksrevisjonen) and others asking about our activities. 
 
-The field- or cruise leader is responsible for completing the field for his/hers activities. All fields in the database should be completed as long as they are relevant to the activity. When the entry is published all entered information will be available for the outside world, except personal information (individual persons and time periods).
+The field- or cruise leader is responsible for completing the field for his/hers activities. All fields in the database should be completed as long as they are relevant to the activity. When the entry is published all entered information will be available to the outside world, except personal information (individual persons and time periods).
 
 
 #Login
