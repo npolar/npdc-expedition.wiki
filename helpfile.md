@@ -14,11 +14,6 @@ If you do not have a data.npolar.no account, choose the "user menu" icon, write 
 
 If you do not see any green buttons to the right at all when you should be logged in, you are either not logged in or something is wrong. By hovering over the "user menu" button, you should see your login name as a check. If you only see "User menu", try to log in again. If you still do not succeed, [contact us](https://github.com/npolar/npdc-expedition/wiki/helpfile#contact).
 
-#Language
-We are trying to keep the database in English, but if you want Norwegian texts, you can use "Usermenu" and select "English" at the bottom of the menu. Then you will be able to switch to Norwegian texts.
-
-[[https://github.com/npolar/npdc-expedition/blob/master/docs/img/language_detail.png |alt="Add new entry"]]
-
 #Get started
 Go to the homepage, [Norwegian Polar Institute Expedition Database](https://data.npolar.no/expedition). To enter a new entry, choose "New", the green "+"-icon button in the top right corner (see screenshot below).
 
