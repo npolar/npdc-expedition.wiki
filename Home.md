@@ -7,7 +7,7 @@ Welcome to the npdc-expedition wiki!
 
 [Tabs:](https://github.com/npolar/npdc-expedition/wiki/helpfile#tabs)
 - [Core](https://github.com/npolar/npdc-expedition/wiki/helpfile#core) <br />
-- [Activites](https://github.com/npolar/npdc-expedition/wiki/helpfile#activites) <br />
+- [Activites](https://github.com/npolar/npdc-expedition/wiki/helpfile#activities) <br />
 - [People](https://github.com/npolar/npdc-expedition/wiki/helpfile#people) <br />
 - [Locations](https://github.com/npolar/npdc-expedition/wiki/helpfile#locations) <br />
 - [Tracks](https://github.com/npolar/npdc-expedition/wiki/helpfile#tracks) <br />
