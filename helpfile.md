@@ -71,8 +71,6 @@ The first tab contains overview information.
 
 
 ##People
-Choose between the PEOPLE tab or the GROUP tab.
-
 **First name/Last name:** Register the name of the person, typically this is the researcher of staff/logistics operations.
 
 **Organisation:** List the person's organisation. Organizations also have autocomplete, so be careful when typing to choose the correct organization if it is available. Avoid abbreviations.
@@ -84,7 +82,7 @@ Choose between the PEOPLE tab or the GROUP tab.
 **Expedition dates:** Register the arrival and departure date of the person. If the person leaves f.ex. on a field trip and returns later, it should be registered twice - first arrival and departure date and last arrival and departure date. 
 
 ##Locations
-Choose between the locations tab or the track tab.  
+Choose between the locations tab OR the track tab.  
 
 [[https://github.com/npolar/npdc-expedition/blob/master/docs/img/Expedition_map_small.png | alt="Add boundary box in map"]]
 
@@ -105,7 +103,7 @@ Choose between the locations tab or the track tab.
 **End date:** End date for the location stay.
 
 ##Tracks
-Choose between the locations tab or the track tab. The track itself should be sent to  [the Environmental Data Section](https://github.com/npolar/npdc-expedition/wiki/helpfile#contact)
+Choose between the locations tab OR the track tab. The track itself should be sent to  [the Environmental Data Section](https://github.com/npolar/npdc-expedition/wiki/helpfile#contact)
  
 **Placename:**  Add a placename.
 
