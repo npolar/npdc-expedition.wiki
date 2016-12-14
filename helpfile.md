@@ -77,8 +77,6 @@ The first tab contains overview information.
 **Expedition dates:** Register the arrival and departure date of the person. If the person leaves f.ex. on a field trip and returns later, it should be registered twice - first arrival and departure date and last arrival and departure date. 
 
 ##Locations
-Choose between the locations tab OR the track tab.  
-
 [[https://github.com/npolar/npdc-expedition/blob/master/docs/img/Expedition_map_small.png | alt="Add boundary box in map"]]
 
 **North:** Draw a bounding box on the map. North will be added automatically.
@@ -91,18 +89,7 @@ Choose between the locations tab OR the track tab.
 
 **Placename:**  Add a placename.
 
-**Predefined area:** Choose a predefined area.
-
-**Start date:**  Start date for the location stay.
-
-**End date:** End date for the location stay.
-
-##Tracks
-Choose between the locations tab OR the track tab. The track itself should be sent to  [the Environmental Data Section](https://github.com/npolar/npdc-expedition/wiki/helpfile#contact)
- 
-**Placename:**  Add a placename.
-
-**Predefined area:** Choose a predefined area.
+**Predefined area:** Choose a predefined area. For cruises, it is important to include the name of the sea as well. f.ex. work in Kongsfjorden, should include "Arctic Sea" as a predefined area - we need the sea names for the SeaDataNet collaboration (see background above).
 
 **Start date:**  Start date for the location stay.
 
@@ -111,6 +98,8 @@ Choose between the locations tab OR the track tab. The track itself should be se
 
 ##File upload
 Upload other files here such as images, logs etc.
+
+The track should be sent to  [the Environmental Data Section](https://github.com/npolar/npdc-expedition/wiki/helpfile#contact)
 
 
 ##Edits
