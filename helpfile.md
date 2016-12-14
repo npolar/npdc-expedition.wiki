@@ -89,7 +89,7 @@ The first tab contains overview information.
 
 **Placename:**  Add a placename.
 
-**Predefined area:** Choose a predefined area. For cruises, it is important to include the name of the sea as well. f.ex. work in Kongsfjorden, should include "Arctic Sea" as a predefined area - we need the sea names for the SeaDataNet collaboration (see background above).
+**Predefined area:** Choose a predefined area. For cruises, it is important to include the name of the sea as well. f.ex. work in Kongsfjorden, should include "Arctic Sea" as a predefined area - we need the sea names for the SeaDataNet collaboration (see [background](https://github.com/npolar/npdc-expedition/wiki/helpfile#background) above).
 
 **Start date:**  Start date for the location stay.
 
