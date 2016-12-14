@@ -95,6 +95,8 @@ The first tab contains overview information.
 
 **End date:** End date for the location stay.
 
+Repeat the last fields for as many times a needed (use the blue +-button down to the right).
+
 
 ##File upload
 Upload other files here such as images, logs etc.
