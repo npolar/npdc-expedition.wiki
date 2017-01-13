@@ -66,6 +66,8 @@ The first tab contains overview information.
 
 
 ##People
+All NPI employees participating must be registered. We need to receive annual statistics for NPI research days in field. If dates for NPI employees are omitted, it is assumed that they participate the whole time so that expedition start and end dates will be used. It is not necessary to register external persons.
+
 **First name/Last name:** Register the name of the person, typically this is the researcher of staff/logistics operations.
 
 **Organisation:** List the person's organisation. Organizations also have autocomplete, so be careful when typing to choose the correct organization if it is available. Avoid abbreviations.
