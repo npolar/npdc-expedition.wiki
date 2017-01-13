@@ -79,7 +79,7 @@ All NPI employees participating must be registered. We annual statistics for NPI
 **Expedition dates:** Register the arrival and departure date of the person. If the person leaves f.ex. on a field trip and returns later, it should be registered twice - first arrival and departure date and last arrival and departure date. 
 
 ##Locations
-Draw a bounding box on the map for the working areas. In addition, if you are not going with Lance send the tracks to the Environmental Data Section by email. For fieldwork the whole track is not needed, only important points such as camping sites and points where the research or other activity took place.  
+Draw a bounding box on the map for the working areas. Also, if you are not going on a cruise with Lance, send the tracks to the Environmental Data Section by email. For fieldwork the whole track is not needed, only important points such as camping sites and points where the research or other activity took place.  
 
 [[https://github.com/npolar/npdc-expedition/blob/master/docs/img/Expedition_map_small.png | alt="Add boundary box in map"]]
 
