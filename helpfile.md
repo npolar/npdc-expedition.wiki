@@ -3,6 +3,8 @@ The Norwegian Polar Institute Expedition Database is a tool for keeping track of
 
 The field- or cruise leader is responsible for completing the field for his/hers activities. According to SeaDataNet, the expedition report should be submitted to the National Oceanographic Data Centre (NODC, here Institute of Marine Research) no later than two weeks after the cruise. All fields in the database should be completed as long as they are relevant to the activity. When the entry is published all entered information will be available to the outside world, except personal information (individual persons and time periods).
 
+In addition to the expedition database, NPI have a separate database for our two research stations: the Sverdrup Research Station in Ny-Ålesund and Troll Research Station in Dronning Maud Land. OLA staff will complete the information for Troll, while we work with RiS database to harvest information about stays in Ny-Ålesund to our system. So, as of now, you do not have to include information in the expedition database for days spent at one of these two stations. But note, if you have a combined stay, f.ex in Ny-Ålesund and out in the field, you have to include the days in the field in this database. 
+
 
 #Login
 To enter a new entry in the database or to edit a draft entry, start by logging in to 
@@ -27,7 +29,7 @@ You can add a new entry by clicking on the blue "+"-symbol or expand an already 
 
 You can switch between tabs as you wish without saving, but you should save from time to time not to loose data. After you have saved the information, the first tab page will appear again.
 
-On the last tab, "Edits", when you set "draft (not visible to Internet users)" to "no" and save, the entry will be visible to Internet users. If set to "yes" the entry will not be visible to Internet users.
+On the last tab, "Edits", unless you set "draft (not visible to Internet users)" to "yes" and save, the entry will be visible to Internet users.
 
 
 #Tabs
@@ -39,7 +41,7 @@ The first tab contains overview information.
 
 **Type of expedition:** Either cruise or field work
 
-**Summary:** Write a short summary of the activity.
+**Summary:** Write a short summary of the activity. This should describe your activity in few words to the outside world. 
 
 **Departure date:** Date when you are starting the expedition.
 
@@ -53,7 +55,7 @@ The first tab contains overview information.
 
 ##Activities
 
-**Part of research program:** Name the research program if there is one.
+**Part of research program:** Name the research program if there is one. This is an entry under development, so you do not have to pay attention to it jet. 
 
 **Activity:**
 **Activity type:** Classify the activity type.
@@ -66,20 +68,20 @@ The first tab contains overview information.
 
 
 ##People
-All NPI employees participating must be registered. We annual statistics for NPI research days in field. If dates for NPI employees are omitted, expedition start and end dates will be used. It is not necessary to register participating colaborating partners. However for cruises with Lance, data will be forwarded externally so it can be polite to include principal investigators by name.
+All NPI employees participating must be registered, as we will summarize . We annual statistics for NPI research days in field. If dates for NPI employees are omitted, expedition start and end dates will be used. It is not necessary to register participating collaborating partners. However, for cruises with Lance, data will be forwarded externally so it can be polite to include principal investigators by name.
 
-**First name/Last name:** Register the name of the person, typically this is the researcher of staff/logistics operations.
+**First name/Last name:** Register the name of the person.
 
 **Organisation:** List the person's organisation. Organizations also have autocomplete, so be careful when typing to choose the correct organization if it is available. Avoid abbreviations.
 
 **Country:** List the person's country.
 
-**Roles:** choose all the roles that apply for the person.
+**Roles:** Choose all the roles that apply for the person. Make sure to assign the role expedition/cruise leader to one person. 
 
-**Expedition dates:** Register the arrival and departure date of the person. If the person leaves f.ex. on a field trip and returns later, it should be registered twice - first arrival and departure date and last arrival and departure date. 
+**Expedition dates:** Register the arrival and departure date of the person. If left open, this will automatically be set to the expedition start and end date. If the person leaves f.ex. on a field trip and returns later, it should be registered twice - first arrival and departure date and last arrival and departure date. 
 
 ##Locations
-Draw a bounding box on the map for the working areas. Also, if you are not going on a cruise with Lance, send the tracks to the Environmental Data Section by email. For fieldwork the whole track is not needed, only important points such as camping sites and points where the research or other activity took place.  
+Draw a bounding box on the map for the working areas. In addition, send the tracks to the Environmental Data Section by email. For fieldwork, the whole track is not needed, only locations such as camping sites and points where the research/other activity took place.   
 
 [[https://github.com/npolar/npdc-expedition/blob/master/docs/img/Expedition_map_small.png | alt="Add boundary box in map"]]
 
@@ -91,7 +93,7 @@ Draw a bounding box on the map for the working areas. Also, if you are not going
 
 **West:** Draw a bounding box on the map. West will be added automatically.
 
-**Placename:**  Add a placename.
+**Placename:**  Add a placename. Note - a bounding box around f.ex. Ny-Ålesund, will not automatically tick Ny-Ålesund as location. In this case a placename should be added.
 
 **Predefined area:** Choose a predefined area. For cruises, it is important to include the name of the sea as well. f.ex. work in Kongsfjorden, should include "Arctic Sea" as a predefined area - we need the sea names for the SeaDataNet collaboration (see [background](https://github.com/npolar/npdc-expedition/wiki/helpfile#background) above).
 
@@ -109,12 +111,12 @@ The track should be sent to  [the Environmental Data Section](https://github.com
 
 
 ##Edits
-**Draft (not visible to Internet users):** When set to "yes" the entry will not be a part of the statistics.
+**Draft (not visible to Internet users):** When all the field are completed, change the draft to “no”. When set to "yes" the entry is not published (it will not be a part of the statistics nor visible on the web).
 
 **Created, created by, updated, updated by:** These fields are updated automatically and only included to
 show who added the entry in case you need to contact them if something is wrong f.ex.
 
-**Comment for major registration updates:** Here you should add big changes to an entry, f.ex. if you found out that more people than you first registered actually came and you had to alter the entry  and thus also the statistics afterwards.
+**Comment for major registration updates:** Here you can should add big changes to an entry, f.ex. if you found out that more people than you first registered actually came and you had to alter the entry and thus also the statistics afterwards.
 
 ##Contact
 <a href="mailto:siri.uldal@npolar.no" onmouseover="this.href=this.href.replace(/x/g,'');">Siri Uldal</a> Environmental Data Section (technical)
