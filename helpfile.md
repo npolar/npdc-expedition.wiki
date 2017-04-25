@@ -1,4 +1,4 @@
-#Background
+# Background
 The Norwegian Polar Institute Expedition Database is a tool for keeping track of NPI’s expeditions in the long run. The database will be used for presenting our expeditions to the outside world, and for reporting to our owners, Office of the Auditor General in Norway (Riksrevisjonen) and others asking about our activities. We also deliver all cruise data to [IMR](https://www.imr.no/nn-no)/[SeaDataNet](http://www.seadatanet.org/) as a part of a larger, international cooperation.
 
 The field- or cruise leader is responsible for completing the field for his/hers activities. According to SeaDataNet, the expedition report should be submitted to the National Oceanographic Data Centre (NODC, here Institute of Marine Research) no later than two weeks after the cruise. All fields in the database should be completed as long as they are relevant to the activity. When the entry is published all entered information will be available to the outside world, except personal information (individual persons and time periods).
@@ -6,7 +6,7 @@ The field- or cruise leader is responsible for completing the field for his/hers
 In addition to the expedition database, NPI have a separate database for our two research stations: the Sverdrup Research Station in Ny-Ålesund and Troll Research Station in Dronning Maud Land. OLA staff will complete the information for Troll, while we work with RiS database to harvest information about stays in Ny-Ålesund to our system. So, as of now, you do not have to include information in the expedition database for days spent at one of these two stations. But note, if you have a combined stay, f.ex in Ny-Ålesund and out in the field, you have to include the days in the field in this database. 
 
 
-#Login
+# Login
 To enter a new entry in the database or to edit a draft entry, start by logging in to 
 [Norwegian Polar Institute Expedition Database](https://data.npolar.no/expedition). Use the "user menu" button located in the upper right corner (se picture below).
 
@@ -16,7 +16,7 @@ If you do not have a data.npolar.no account, choose the "user menu" icon, write 
 
 If you do not see any green buttons to the right at all when you should be logged in, you are either not logged in or something is wrong. By hovering over the "user menu" button, you should see your login name as a check. If you only see "User menu", try to log in again. If you still do not succeed, [contact us](https://github.com/npolar/npdc-expedition/wiki/helpfile#contact).
 
-#Get started
+# Get started
 Go to the homepage, [Norwegian Polar Institute Expedition Database](https://data.npolar.no/expedition). To enter a new entry, choose "New", the green "+"-icon button in the top right corner (see screenshot below).
 
 [[https://github.com/npolar/npdc-expedition/blob/master/docs/img/800px-Expedition_new_small.png |alt="Use new button"]]
@@ -32,9 +32,9 @@ You can switch between tabs as you wish without saving, but you should save from
 On the last tab, "Edits", unless you set "draft (not visible to Internet users)" to "yes" and save, the entry will be visible to Internet users.
 
 
-#Tabs
+# Tabs
 
-##Expedition
+## Expedition
 The first tab contains overview information.
  
 **Expedition name:** Name of the expedition. Please pay extra attention when making the title. Make a title that is understandable to everybody, and avoid abbreviations.  
