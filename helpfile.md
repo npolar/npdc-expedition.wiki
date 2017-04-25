@@ -53,7 +53,7 @@ The first tab contains overview information.
 
 **Platforms:** Choose a platform from the select list. If the platform is a ship, include vessel name: In some cases also platforms other than ships could have a name. Cruise responsible is only applicable for Kronprins Haakon: Please add who was responsible for the cruise, usually the Norwegian Polar Institute, Institute of Marine Research or the Arctic University of Norway. 
 
-##Activities
+## Activities
 
 **Part of research program:** Name the research program if there is one. This is an entry under development, so you do not have to pay attention to it jet. 
 
@@ -67,7 +67,7 @@ The first tab contains overview information.
 **Topics:** Select all the topics that applies.
 
 
-##People
+## People
 All NPI employees participating must be registered, as we will summarize . We annual statistics for NPI research days in field. If dates for NPI employees are omitted, expedition start and end dates will be used. It is not necessary to register participating collaborating partners. However, for cruises with Lance, data will be forwarded externally so it can be polite to include principal investigators by name.
 
 **First name/Last name:** Register the name of the person.
@@ -80,7 +80,7 @@ All NPI employees participating must be registered, as we will summarize . We an
 
 **Expedition dates:** Register the arrival and departure date of the person. If left open, this will automatically be set to the expedition start and end date. If the person leaves f.ex. on a field trip and returns later, it should be registered twice - first arrival and departure date and last arrival and departure date. 
 
-##Locations
+## Locations
 Draw a bounding box on the map for the working areas. In addition, send the tracks to the Environmental Data Section by email. For fieldwork, the whole track is not needed, only locations such as camping sites and points where the research/other activity took place.   
 
 [[https://github.com/npolar/npdc-expedition/blob/master/docs/img/Expedition_map_small.png | alt="Add boundary box in map"]]
@@ -104,13 +104,13 @@ Draw a bounding box on the map for the working areas. In addition, send the trac
 Repeat the last fields for as many times a needed (use the blue +-button down to the right).
 
 
-##File upload
+## File upload
 Upload other files here such as images, logs etc.
 
 The track should be sent to  [the Environmental Data Section](https://github.com/npolar/npdc-expedition/wiki/helpfile#contact)
 
 
-##Edits
+## Edits
 **Draft (not visible to Internet users):** When all the field are completed, change the draft to “no”. When set to "yes" the entry is not published (it will not be a part of the statistics nor visible on the web).
 
 **Created, created by, updated, updated by:** These fields are updated automatically and only included to
@@ -118,7 +118,7 @@ show who added the entry in case you need to contact them if something is wrong 
 
 **Comment for major registration updates:** Here you can should add big changes to an entry, f.ex. if you found out that more people than you first registered actually came and you had to alter the entry and thus also the statistics afterwards.
 
-##Contact
+## Contact
 <a href="mailto:siri.uldal@npolar.no" onmouseover="this.href=this.href.replace(/x/g,'');">Siri Uldal</a> Environmental Data Section (technical)
 
 <a href="mailto:christina.pedersen@npolar.no" onmouseover="this.href=this.href.replace(/x/g,'');">Christina A. Pedersen</a> Research Department (content issues)
