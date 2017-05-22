@@ -118,12 +118,12 @@ show who added the entry in case you need to contact them if something is wrong 
 
 **Comment for major registration updates:** Here you can should add big changes to an entry, f.ex. if you found out that more people than you first registered actually came and you had to alter the entry and thus also the statistics afterwards.
 
-## Statistics
+# Statistics
 If dates are not filled in, statistics are estimated across all database entries. 
 
 Statistics are counted per named person, so if there are no persons connected with the expedition, the expedition is not included in the statistics either. If persons are included but without dates, it is assumed that all persons join from expedition from start date to end date. If dates are included with the persons, these days are used to summarize the number of days in all estimations except locations, that have their own days.
 
-## Contact
+# Contact
 <a href="mailto:siri.uldal@npolar.no" onmouseover="this.href=this.href.replace(/x/g,'');">Siri Uldal</a> Environmental Data Section (technical)
 
 <a href="mailto:christina.pedersen@npolar.no" onmouseover="this.href=this.href.replace(/x/g,'');">Christina A. Pedersen</a> Research Department (content issues)
