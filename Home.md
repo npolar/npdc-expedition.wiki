@@ -4,6 +4,7 @@ Welcome to the npdc-expedition wiki!
 [Background](https://github.com/npolar/npdc-expedition/wiki/helpfile#Background)<br />
 [Login](https://github.com/npolar/npdc-expedition/wiki/helpfile#login)<br />
 [Get started](https://github.com/npolar/npdc-expedition/wiki/helpfile#get-started)<br />
+[Statistics](https://github.com/npolar/npdc-expedition/wiki/helpfile#statistics)<br />
 [Contact](https://github.com/npolar/npdc-expedition/wiki/helpfile#contact)
 
 [Tabs:](https://github.com/npolar/npdc-course/wiki/helpfile#tabs)
