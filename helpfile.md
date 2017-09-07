@@ -3,6 +3,8 @@ The Norwegian Polar Institute Expedition Database is a tool for keeping long ter
 
 The field- or cruise leader is responsible for entering and completing the field for his/hers field activity. According to SeaDataNet, the expedition report should be submitted to the National Oceanographic Data Centre (NODC, here Institute of Marine Research) no later than two weeks after the cruise. All fields in the database should be completed as long as they are relevant to the activity. 
 
+The language in the database should be English!
+
 All personnel taking part in the expedition should be included, also participating personnel from other organizations. 
 
 When the field activity entry is published, all information will be available to the outside world, except personal information (individual persons and time periods).
