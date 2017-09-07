@@ -1,16 +1,18 @@
 # Background
 The Norwegian Polar Institute Expedition Database is a tool for keeping long term track of NPI’s expeditions. The database is a reporting tool, not a planning tool, i.e. data is to be entered into the database after the expedition has taken place. The database will be used for presenting NPI expeditions to the outside world, and for reporting to our owners, Office of the Auditor General in Norway (Riksrevisjonen) and others asking about our activities. We also deliver all cruise data to [IMR](https://www.imr.no/nn-no)/[SeaDataNet](http://www.seadatanet.org/) as a part of a larger, international cooperation.
 
+We are working on setting up a nice mapping tool that shows all our expeditions, with track, summary, named PI and an image.
+
 The field- or cruise leader is responsible for entering and completing the field for his/hers field activity. According to SeaDataNet, the expedition report should be submitted to the National Oceanographic Data Centre (NODC, here Institute of Marine Research) no later than two weeks after the cruise. All fields in the database should be completed as long as they are relevant to the activity. 
-
-The language in the database should be English!
-
-All personnel taking part in the expedition should be included, also participating personnel from other organizations. 
 
 When the field activity entry is published, all information will be available to the outside world, except personal information (individual persons and time periods).
 
 In addition to the expedition database, NPI have a separate database for the two research stations: the Sverdrup Research Station in Ny-Ålesund and Troll Research Station in Dronning Maud Land. OLA staff will deliver the information for Troll station, while we work with RiS database to harvest information about stays in Ny-Ålesund to our system. So, as of now, you do not have to include information in the expedition database for days spent at one of these two stations. But note, if you have a combined stay, f.ex. in Ny-Ålesund and out in the field, you have to register the field-days in this database. 
 
+# Please note
+The language in the database is English!
+
+All personnel taking part in the expedition should be included, also participating personnel from other organizations. 
 
 # Login
 To enter a new entry in the database or to edit a draft entry, start by logging in to 
