@@ -7,7 +7,7 @@ All personnel taking part in the expedition should be included, also participati
 
 When the field activity entry is published, all information will be available to the outside world, except personal information (individual persons and time periods).
 
-In addition to the expedition database, NPI have a separate database for the two research stations: the Sverdrup Research Station in Ny-Ålesund and Troll Research Station in Dronning Maud Land. OLA staff will deliver the information for Troll station, while we work with RiS database to harvest information about stays in Ny-Ålesund to our system. So, as of now, you do not have to include information in the expedition database for days spent at one of these two stations. But note, if you have a combined stay, f.ex. in Ny-Ålesund and out in the field, you have to include the days in the field in this database. 
+In addition to the expedition database, NPI have a separate database for the two research stations: the Sverdrup Research Station in Ny-Ålesund and Troll Research Station in Dronning Maud Land. OLA staff will deliver the information for Troll station, while we work with RiS database to harvest information about stays in Ny-Ålesund to our system. So, as of now, you do not have to include information in the expedition database for days spent at one of these two stations. But note, if you have a combined stay, f.ex. in Ny-Ålesund and out in the field, you have to register the field-days in this database. 
 
 
 # Login
