@@ -111,8 +111,6 @@ Statistics are counted as person-days, hence the dates for each person must be c
 
 Mapview (to come): will contain a nice map view of our expeditions with possibilities to filter the information. 
 
-Statistics are counted per named person, so if there are no persons connected with the expedition, the expedition is not included in the statistics either. If persons are included but without dates, it is assumed that all persons join from expedition from start to end. If dates are included with the persons, these days are used to summarize the number of days in all estimations except locations, that have their own days.
-
 # Contact
 <a href="mailto:siri.uldal@npolar.no" onmouseover="this.href=this.href.replace(/x/g,'');">Siri Uldal</a> Environmental Data Section (technical)
 
